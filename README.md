@@ -44,7 +44,8 @@ Bu depo, İleri Mikroişlemciler dersi kapsamında **Tiva C Series TM4C123G Laun
 * **PC Arayüzü (C#):** [`PC_Arayuz_SharpDevelop`](PC_Arayuz_SharpDevelop/)
 * **Açıklama:** Tiva C (UART0, 9600 Baud) ile bilgisayar arasında metin ve saat (`#HH:MM:SS`) gönderip alma uygulaması.
 * **Çalışma Görüntüsü:**
-<!-- Buraya UART GIF'ini veya fotoğrafını sürükle-bırak -->
+
+<img width="640" height="361" alt="odev_UART" src="https://github.com/user-attachments/assets/1370f49b-9cc6-4beb-b5cf-c45e931ec53f" />
 
 ---
 
