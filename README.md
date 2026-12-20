@@ -8,7 +8,7 @@ Bu depo, İleri Mikroişlemciler dersi kapsamında **Tiva C Series TM4C123G Laun
 * **Klasör:** [`odev1_LCD_Surme`](odev1_LCD_Surme/)
 * **Açıklama:** HD44780 uyumlu 16x2 LCD'nin hazır kütüphane olmadan 4-bit modda sürülmesi. 1. satırda ad soyad, 2. satırda öğrenci numarası gösterimi ve ardından kayan yazı uygulaması.
 * **Çalışma Görüntüsü:**
-<!-- Buraya odev1 fotoğrafını ve/veya GIF'ini sürükle-bırak -->
+<img width="640" height="361" alt="odev1" src="https://github.com/user-attachments/assets/8343ab6b-9485-4a25-a94d-42922944d1e8" />
 
 ---
 
