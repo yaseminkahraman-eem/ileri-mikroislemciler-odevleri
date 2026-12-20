@@ -54,4 +54,5 @@ Bu depo, İleri Mikroişlemciler dersi kapsamında **Tiva C Series TM4C123G Laun
 * **PC Arayüzü (C#):** [`PC_Arayuz_SharpDevelop`](PC_Arayuz_SharpDevelop/)
 * **Açıklama:** PE3 (AIN0) üzerinden 12-bit ADC (0–4095) değerinin okunup LCD sağ alt köşesinde 4 haneli olarak gösterilmesi ve UART üzerinden SharpDevelop arayüzüne anlık aktarılması.
 * **Çalışma Görüntüsü:**
-<!-- Buraya ADC GIF'ini veya fotoğrafını sürükle-bırak -->
+
+<img width="640" height="361" alt="odev_ADC" src="https://github.com/user-attachments/assets/06f22092-ab08-4844-a055-df7502a42e59" />
