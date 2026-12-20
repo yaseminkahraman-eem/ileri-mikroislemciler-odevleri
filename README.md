@@ -35,8 +35,8 @@ Bu depo, İleri Mikroişlemciler dersi kapsamında **Tiva C Series TM4C123G Laun
 * **Klasör:** [`TIMER`](TIMER/)
 * **Açıklama:** Timer0 modülü ile 1 saniyelik kesme (interrupt) kullanılarak saat/zamanlama uygulaması.
 * **Çalışma Görüntüsü:**
-<!-- Buraya TIMER GIF'ini veya fotoğrafını sürükle-bırak -->
 
+<img width="640" height="361" alt="odev_TIMER" src="https://github.com/user-attachments/assets/6ee1f8a0-65af-4192-babf-ed5802c9177c" />
 ---
 
 ## 5. UART Ödevi (PC - Tiva C Seri Haberleşme)
